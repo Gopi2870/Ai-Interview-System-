@@ -6,8 +6,8 @@
 | Phase 2: Authentication, Authorization & Security | 10 / 10 | Completed |
 | Phase 3: AI Interview Engine & Adaptive Questions | 10 / 10 | Completed |
 | Phase 4: Resume Parsing & Intelligence | 10 / 10 | Completed |
-| Phase 5: Voice Interviews & Speech Analysis | 0 / 10 | In Progress |
-| Phase 6: Technical Interviews & Coding Laboratory | 0 / 10 | Pending |
+| Phase 5: Voice Interviews & Speech Analysis | 10 / 10 | Completed |
+| Phase 6: Technical Interviews & Coding Laboratory | 0 / 10 | In Progress |
 | Phase 7: AI Evaluation & Scoring Engine | 0 / 10 | Pending |
 | Phase 8: Frontend, Dashboard & User Experience | 0 / 10 | Pending |
 | Phase 9: Advanced AI, Multilingual Support & SaaS | 0 / 10 | Pending |
@@ -56,3 +56,13 @@
 | 38 | Phase 4 | `feature/phase04-pr38-resume-question-seeder` | #38 | feat: add resume question seeder | Merged |
 | 39 | Phase 4 | `feature/phase04-pr39-resume-anonymizer` | #39 | feat: add resume PII anonymizer | Merged |
 | 40 | Phase 4 | `feature/phase04-pr40-phase4-tracker` | #40 | docs: update PR_TRACKER.md for Phase 4 completion | Merged |
+| 41 | Phase 5 | `feature/phase05-pr41-speech-pacing` | #41 | feat: add speech pacing WPM analyzer | Merged |
+| 42 | Phase 5 | `feature/phase05-pr42-filler-detector` | #42 | feat: add filler word detector | Merged |
+| 43 | Phase 5 | `feature/phase05-pr43-stt-provider` | #43 | feat: add SpeechToTextService | Merged |
+| 44 | Phase 5 | `feature/phase05-pr44-tts-provider` | #44 | feat: add TextToSpeechService SSML builder | Merged |
+| 45 | Phase 5 | `feature/phase05-pr45-vocal-confidence` | #45 | feat: add vocal confidence scorer | Merged |
+| 46 | Phase 5 | `feature/phase05-pr46-audio-validator` | #46 | feat: add audio upload validator | Merged |
+| 47 | Phase 5 | `feature/phase05-pr47-transcript-cleaner` | #47 | feat: add transcript cleaner | Merged |
+| 48 | Phase 5 | `feature/phase05-pr48-voice-routes` | #48 | feat: add voice analysis FastAPI routes | Merged |
+| 49 | Phase 5 | `feature/phase05-pr49-frontend-voice-metrics` | #49 | feat: add VoiceMetricsBar frontend component | Merged |
+| 50 | Phase 5 | `feature/phase05-pr50-phase5-tracker` | #50 | docs: update PR_TRACKER.md for Phase 5 completion | Merged |
