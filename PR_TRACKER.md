@@ -8,8 +8,8 @@
 | Phase 4: Resume Parsing & Intelligence | 10 / 10 | Completed |
 | Phase 5: Voice Interviews & Speech Analysis | 10 / 10 | Completed |
 | Phase 6: Technical Interviews & Coding Laboratory | 10 / 10 | Completed |
-| Phase 7: AI Evaluation & Scoring Engine | 0 / 10 | In Progress |
-| Phase 8: Frontend, Dashboard & User Experience | 0 / 10 | Pending |
+| Phase 7: AI Evaluation & Scoring Engine | 10 / 10 | Completed |
+| Phase 8: Frontend, Dashboard & User Experience | 0 / 10 | In Progress |
 | Phase 9: Advanced AI, Multilingual Support & SaaS | 0 / 10 | Pending |
 | Phase 10: Testing, Performance, DevOps & Production Readiness | 0 / 10 | Pending |
 
@@ -76,3 +76,13 @@
 | 58 | Phase 6 | `feature/phase06-pr58-coding-routes` | #58 | feat: add coding lab FastAPI routes | Merged |
 | 59 | Phase 6 | `feature/phase06-pr59-frontend-coding-panel` | #59 | feat: add CodingLabSummary frontend component | Merged |
 | 60 | Phase 6 | `feature/phase06-pr60-phase6-tracker` | #60 | docs: update PR_TRACKER.md for Phase 6 completion | Merged |
+| 61 | Phase 7 | `feature/phase07-pr61-star-rubric` | #61 | feat: add STAR rubric evaluator | Merged |
+| 62 | Phase 7 | `feature/phase07-pr62-weighted-scorer` | #62 | feat: add weighted scorecard aggregator | Merged |
+| 63 | Phase 7 | `feature/phase07-pr63-percentile-ranker` | #63 | feat: add cohort percentile ranker | Merged |
+| 64 | Phase 7 | `feature/phase07-pr64-feedback-generator` | #64 | feat: add dimension feedback generator | Merged |
+| 65 | Phase 7 | `feature/phase07-pr65-hiring-recommendation` | #65 | feat: add hiring decision recommendation engine | Merged |
+| 66 | Phase 7 | `feature/phase07-pr66-report-exporter` | #66 | feat: add JSON and Markdown report exporter | Merged |
+| 67 | Phase 7 | `feature/phase07-pr67-bias-calibration` | #67 | feat: add score calibration helper | Merged |
+| 68 | Phase 7 | `feature/phase07-pr68-evaluation-routes` | #68 | feat: add evaluation FastAPI routes | Merged |
+| 69 | Phase 7 | `feature/phase07-pr69-frontend-scorecard` | #69 | feat: add ScorecardBreakdown frontend component | Merged |
+| 70 | Phase 7 | `feature/phase07-pr70-phase7-tracker` | #70 | docs: update PR_TRACKER.md for Phase 7 completion | Merged |
