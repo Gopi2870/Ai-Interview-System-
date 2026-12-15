@@ -7,8 +7,8 @@
 | Phase 3: AI Interview Engine & Adaptive Questions | 10 / 10 | Completed |
 | Phase 4: Resume Parsing & Intelligence | 10 / 10 | Completed |
 | Phase 5: Voice Interviews & Speech Analysis | 10 / 10 | Completed |
-| Phase 6: Technical Interviews & Coding Laboratory | 0 / 10 | In Progress |
-| Phase 7: AI Evaluation & Scoring Engine | 0 / 10 | Pending |
+| Phase 6: Technical Interviews & Coding Laboratory | 10 / 10 | Completed |
+| Phase 7: AI Evaluation & Scoring Engine | 0 / 10 | In Progress |
 | Phase 8: Frontend, Dashboard & User Experience | 0 / 10 | Pending |
 | Phase 9: Advanced AI, Multilingual Support & SaaS | 0 / 10 | Pending |
 | Phase 10: Testing, Performance, DevOps & Production Readiness | 0 / 10 | Pending |
@@ -66,3 +66,13 @@
 | 48 | Phase 5 | `feature/phase05-pr48-voice-routes` | #48 | feat: add voice analysis FastAPI routes | Merged |
 | 49 | Phase 5 | `feature/phase05-pr49-frontend-voice-metrics` | #49 | feat: add VoiceMetricsBar frontend component | Merged |
 | 50 | Phase 5 | `feature/phase05-pr50-phase5-tracker` | #50 | docs: update PR_TRACKER.md for Phase 5 completion | Merged |
+| 51 | Phase 6 | `feature/phase06-pr51-coding-challenges` | #51 | feat: add curated coding challenges bank | Merged |
+| 52 | Phase 6 | `feature/phase06-pr52-code-sandbox` | #52 | feat: add AST-guarded code sandbox | Merged |
+| 53 | Phase 6 | `feature/phase06-pr53-test-case-runner` | #53 | feat: add coding test-case runner | Merged |
+| 54 | Phase 6 | `feature/phase06-pr54-complexity-estimator` | #54 | feat: add AST time complexity estimator | Merged |
+| 55 | Phase 6 | `feature/phase06-pr55-code-quality-linter` | #55 | feat: add code quality analyzer | Merged |
+| 56 | Phase 6 | `feature/phase06-pr56-system-design-rubric` | #56 | feat: add system design rubric evaluator | Merged |
+| 57 | Phase 6 | `feature/phase06-pr57-sql-evaluator` | #57 | feat: add SQL query safety validator | Merged |
+| 58 | Phase 6 | `feature/phase06-pr58-coding-routes` | #58 | feat: add coding lab FastAPI routes | Merged |
+| 59 | Phase 6 | `feature/phase06-pr59-frontend-coding-panel` | #59 | feat: add CodingLabSummary frontend component | Merged |
+| 60 | Phase 6 | `feature/phase06-pr60-phase6-tracker` | #60 | docs: update PR_TRACKER.md for Phase 6 completion | Merged |
