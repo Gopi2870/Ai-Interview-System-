@@ -5,8 +5,8 @@
 | Phase 1: Architecture, Refactoring & Code Quality | 10 / 10 | Completed |
 | Phase 2: Authentication, Authorization & Security | 10 / 10 | Completed |
 | Phase 3: AI Interview Engine & Adaptive Questions | 10 / 10 | Completed |
-| Phase 4: Resume Parsing & Intelligence | 0 / 10 | In Progress |
-| Phase 5: Voice Interviews & Speech Analysis | 0 / 10 | Pending |
+| Phase 4: Resume Parsing & Intelligence | 10 / 10 | Completed |
+| Phase 5: Voice Interviews & Speech Analysis | 0 / 10 | In Progress |
 | Phase 6: Technical Interviews & Coding Laboratory | 0 / 10 | Pending |
 | Phase 7: AI Evaluation & Scoring Engine | 0 / 10 | Pending |
 | Phase 8: Frontend, Dashboard & User Experience | 0 / 10 | Pending |
@@ -46,3 +46,13 @@
 | 28 | Phase 3 | `feature/phase03-pr28-topic-coverage` | #28 | feat: add TopicCoverageTracker | Merged |
 | 29 | Phase 3 | `feature/phase03-pr29-llm-provider-router` | #29 | feat: add LLMProviderRouter | Merged |
 | 30 | Phase 3 | `feature/phase03-pr30-phase3-tracker` | #30 | docs: update PR_TRACKER.md for Phase 3 completion | Merged |
+| 31 | Phase 4 | `feature/phase04-pr31-skill-extractor` | #31 | feat: add technical skill extractor | Merged |
+| 32 | Phase 4 | `feature/phase04-pr32-ats-scorer` | #32 | feat: add ATS compatibility scorer | Merged |
+| 33 | Phase 4 | `feature/phase04-pr33-jd-matcher` | #33 | feat: add JD match analyzer | Merged |
+| 34 | Phase 4 | `feature/phase04-pr34-experience-timeline` | #34 | feat: add experience timeline estimator | Merged |
+| 35 | Phase 4 | `feature/phase04-pr35-skill-gap-matrix` | #35 | feat: add skill-gap matrix recommender | Merged |
+| 36 | Phase 4 | `feature/phase04-pr36-resume-section-parser` | #36 | feat: add resume section parser | Merged |
+| 37 | Phase 4 | `feature/phase04-pr37-achievement-quantifier` | #37 | feat: add resume bullet impact analyzer | Merged |
+| 38 | Phase 4 | `feature/phase04-pr38-resume-question-seeder` | #38 | feat: add resume question seeder | Merged |
+| 39 | Phase 4 | `feature/phase04-pr39-resume-anonymizer` | #39 | feat: add resume PII anonymizer | Merged |
+| 40 | Phase 4 | `feature/phase04-pr40-phase4-tracker` | #40 | docs: update PR_TRACKER.md for Phase 4 completion | Merged |
